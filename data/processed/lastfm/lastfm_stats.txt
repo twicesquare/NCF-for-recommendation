@@ -1,0 +1,14 @@
+Last.fm HetRec 2K Preprocessing Summary
+========================================
+Users: 1892
+Items (artists): 17632
+Interactions: 92834
+Split counts: {'train': 74249, 'test': 9310, 'val': 9275}
+Cold-user counts: {False: 1876, True: 16}
+Random seed for pseudo split: 42
+Full output: D:\研究生各类材料\DSS5104\ASSIGN2\data\processed\lastfm\lastfm_interactions.csv
+Train output: D:\研究生各类材料\DSS5104\ASSIGN2\data\processed\lastfm\lastfm_train.csv
+Val output: D:\研究生各类材料\DSS5104\ASSIGN2\data\processed\lastfm\lastfm_val.csv
+Test output: D:\研究生各类材料\DSS5104\ASSIGN2\data\processed\lastfm\lastfm_test.csv
+User mapping: D:\研究生各类材料\DSS5104\ASSIGN2\data\processed\lastfm\lastfm_user_mapping.csv
+Item mapping: D:\研究生各类材料\DSS5104\ASSIGN2\data\processed\lastfm\lastfm_item_mapping.csv

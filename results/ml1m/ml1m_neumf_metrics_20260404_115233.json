@@ -1,0 +1,44 @@
+{
+  "dataset": "ml1m",
+  "model": "NeuMF",
+  "config": {
+    "mf_dim": 32,
+    "mlp_layers": [
+      64,
+      32,
+      16,
+      8
+    ],
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch_size": 1024,
+    "epochs": 3,
+    "num_neg": 4,
+    "eval_num_neg": 100,
+    "topk": 10,
+    "seed": 42
+  },
+  "best_epoch": 3,
+  "best_val_hr": 0.6143056768558952,
+  "test_metrics": {
+    "overall": {
+      "HR@10": 0.543529528997542,
+      "NDCG@10": 0.2879154694973387,
+      "MAP@10": 0.2104565126500123,
+      "num_cases": 60212
+    },
+    "warm": {
+      "HR@10": 0.5435197953182369,
+      "NDCG@10": 0.28791151930268727,
+      "MAP@10": 0.2104532384079991,
+      "num_cases": 60191
+    },
+    "cold": {
+      "HR@10": 0.5714285714285714,
+      "NDCG@10": 0.2992376678910564,
+      "MAP@10": 0.21984126984126987,
+      "num_cases": 21
+    }
+  },
+  "best_model_path": "D:\\研究生各类材料\\DSS5104\\ASSIGN2\\results\\ml1m\\ml1m_neumf_best.pt"
+}

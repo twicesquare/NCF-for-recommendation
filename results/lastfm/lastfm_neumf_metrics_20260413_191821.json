@@ -1,0 +1,44 @@
+{
+  "dataset": "lastfm",
+  "model": "NeuMF",
+  "config": {
+    "mf_dim": 32,
+    "mlp_layers": [
+      64,
+      32,
+      16,
+      8
+    ],
+    "dropout": 0.0,
+    "lr": 0.0005,
+    "batch_size": 1024,
+    "epochs": 20,
+    "num_neg": 4,
+    "eval_num_neg": 100,
+    "topk": 10,
+    "seed": 42
+  },
+  "best_epoch": 20,
+  "best_val_hr": 0.7524528301886793,
+  "test_metrics": {
+    "overall": {
+      "HR@10": 0.7664876476906552,
+      "NDCG@10": 0.6031765587231352,
+      "MAP@10": 0.5508871242732681,
+      "num_cases": 9310
+    },
+    "warm": {
+      "HR@10": 0.7668243388518599,
+      "NDCG@10": 0.603495206256315,
+      "MAP@10": 0.5511996481384784,
+      "num_cases": 9302
+    },
+    "cold": {
+      "HR@10": 0.375,
+      "NDCG@10": 0.23266913951834828,
+      "MAP@10": 0.1875,
+      "num_cases": 8
+    }
+  },
+  "best_model_path": "D:\\研究生各类材料\\DSS5104\\ASSIGN2\\results\\lastfm\\lastfm_neumf_best.pt"
+}
